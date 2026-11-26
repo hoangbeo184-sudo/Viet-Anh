@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d1d">
+<title>VIETANH KEY SHOP</title>
+<style>
+:root{--bg:#080d1d;--panel:#111a2d;--panel2:#0d1528;--line:#26334d;--text:#edf3ff;--muted:#9aa9c4;--blue:#3478f6;--cyan:#36c7f4;--red:#ff6478;--gold:#f4bd55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#142448 0,#080d1d 48%);color:var(--text);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#55a8ff}.wrap{width:min(1080px,94%);margin:auto}.top{padding:13px 16px;text-align:center;color:#f5d58a;background:#2a2115;border:1px solid #5a4425;border-radius:0 0 15px 15px;font-weight:650}
+header{position:sticky;top:0;z-index:5;background:#080d1deF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#f4f7ff;font-size:21px;font-weight:900;letter-spacing:.3px}.logo{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#2875ff,#8b5cf6);font-size:20px}.status{font-size:12px;color:#c3d1e9;background:#17233b;border:1px solid #30415f;border-radius:30px;padding:7px 11px}
+main{padding:22px 0 55px}.panel{background:linear-gradient(145deg,#121c31,#0e1729);border:1px solid var(--line);border-radius:20px;padding:20px;margin:0 0 16px;box-shadow:0 15px 40px #0002}.notice{border:1px solid #624a27;background:#241d16;color:#f4d18a;border-radius:16px;padding:16px;margin-bottom:16px}.notice b{display:block;margin-bottom:5px;font-size:17px}.notice p{margin:4px 0 12px;color:#d6c39e}.notice-actions{display:flex;gap:10px}.btn{border:1px solid transparent;border-radius:12px;padding:12px 15px;background:var(--blue);color:white;font:inherit;font-weight:800;cursor:pointer}.btn.secondary{background:#202b42;border-color:#35445f;color:#e6edfa}.btn.green{background:#087e69}.btn.red{background:#5c2532;border-color:#8a3b4b}.btn:active{transform:scale(.99)}.full{width:100%}
+h2{font-size:19px;line-height:1.3;margin:0 0 15px}.muted{color:var(--muted)}.authgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{width:100%;border:1px solid #35445f;border-radius:12px;background:#0a1223;color:var(--text);padding:14px;font:inherit;outline:none}.field:focus{border-color:#4c91ff;box-shadow:0 0 0 3px #3478f622}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.actions .btn{flex:1}.userline{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#253e70;color:#a9caff;font-weight:900;font-size:20px}.role{border-radius:30px;background:#26334b;color:#b9c9e4;padding:5px 11px;font-size:12px;font-weight:800}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:17px}.stat{background:#0b1427;border:1px solid #273650;border-radius:14px;padding:14px}.stat small{display:block;color:var(--muted)}.stat strong{display:block;color:#9fc4ff;font-size:22px;margin-top:5px}
+.nav{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:17px}.nav button{background:#101b30;border:1px solid #2a3954;color:#c8d6ee;border-radius:12px;padding:12px 7px;font-weight:750}.nav button.active{background:#1d3561;border-color:#4786f7;color:white}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.step{color:#c4d2e9;margin:13px 0 8px}.step b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#263f70;color:#9fc5ff;margin-right:7px}.total{background:#0a1427;border:1px dashed #425778;border-radius:12px;padding:13px;margin:13px 0;font-weight:800}.price{color:#71e0b2}.package{border:1px solid #3b4c6b;background:#0a1427;border-radius:14px;padding:14px;margin:8px 0;cursor:pointer}.package.selected{border:2px solid #548eff;background:#14264a}.package strong{display:block;font-size:17px}.package span{color:#9eb0ce}.list{border:1px dashed #394b69;border-radius:12px;padding:16px;color:var(--muted);text-align:center}.section{scroll-margin-top:95px}
+footer{text-align:center;color:#7788a5;padding:20px 0;font-size:12px}
+.modalbg[hidden]{display:none!important}.modalbg{position:fixed;inset:0;background:#020617d9;z-index:20;display:flex;align-items:center;justify-content:center;padding:20px}.modal{width:min(470px,100%);background:#111827;border:1px solid #fa6178;border-radius:20px;padding:22px;box-shadow:0 20px 70px #0009}.modal h3{color:#ff7888;font-size:21px;margin:0 0 12px}.modal p{font-size:16px;color:#f4d7dc;margin:0 0 18px}.modal .btn{width:100%}.closex{float:right;background:transparent;border:0;color:#aab7cd;font-size:24px;cursor:pointer}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,18px);opacity:0;pointer-events:none;transition:.2s;background:#1c2b4c;color:white;border:1px solid #40577f;border-radius:13px;padding:12px 17px;z-index:30;width:max-content;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.nav{grid-template-columns:repeat(2,1fr)}.authgrid{grid-template-columns:1fr}.status{display:none}.panel{padding:16px}.brand{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="top">⚠️ VIETANH KEY SHOP · Vui lòng kiểm tra thông tin gói key trước khi sử dụng.</div>
+<header><div class="wrap head"><a class="brand" href="#"><span class="logo">VA</span>VIETANH KEY SHOP</a><span class="status">● Khách chưa đăng nhập</span></div></header>
+<main class="wrap">
+<section class="notice" id="systemNotice">
+<b>⚠️ Thông báo hệ thống</b>
+<p>Web có thể tải chậm. Vui lòng kiểm tra kho key trước khi đặt mua.</p>
+<p>🎁 Hỗ trợ: <a href="tel:0337729798">0337729798</a></p>
+<div class="notice-actions"><button class="btn secondary" onclick="this.closest('.notice').hidden=true">Đóng</button><button class="btn" onclick="this.closest('.notice').hidden=true">Đóng 2h</button></div>
+</section>
+
+<section class="panel">
+<h2>⚡ VIETANH KEY SHOP - Đăng nhập / Đăng ký</h2>
+<div class="authgrid"><input class="field" id="username" type="email" autocomplete="username" placeholder="Email đăng ký"><input class="field" id="password" type="password" autocomplete="current-password" placeholder="Mật khẩu (ít nhất 6 ký tự)"></div>
+<div class="actions"><button class="btn" onclick="showToast('Đăng nhập cần máy chủ và cơ sở dữ liệu được cấu hình.')">Đăng nhập</button><button class="btn secondary" onclick="showToast('Đăng ký cần máy chủ để tạo và bảo vệ tài khoản.')">Đăng ký</button></div>
+<p class="muted">Khách · Chưa đăng nhập · CTV</p>
+</section>
+
+<section class="panel">
+<div class="userline"><div class="avatar" id="userAvatar">K</div><div><b id="profileName">Khách</b><div class="muted" id="profileEmail">Chưa đăng nhập</div></div><span class="role" id="profileRole">Khách</span></div>
+<div class="actions"><button class="btn green" onclick="document.getElementById('deposit').scrollIntoView()">💳 Nạp Tiền</button><button class="btn secondary" id="resetPasswordBtn" type="button">🔒 Đặt lại mật khẩu</button></div>
+<div class="stats"><div class="stat"><small>💰 Số dư khả dụng</small><strong>0đ</strong></div><div class="stat"><small>🛍️ Tổng tiền đã mua</small><strong>0đ</strong></div><div class="stat"><small>🔑 Tổng key đã mua</small><strong>0</strong></div><div class="stat"><small>💳 Tổng tiền đã nạp</small><strong>0đ</strong></div></div>
+<div class="nav"><button class="active" onclick="go('buy',this)">⚡ Mua Key Mới</button><button onclick="go('mykeys',this)">📋 Key Của Tôi</button><button onclick="go('history',this)">🕒 Lịch Sử</button><button onclick="go('ranking',this)">🏆 Bảng Xếp Hạng</button><button onclick="go('admin',this)">🛠️ Admin</button></div>
+</section>
+
+<div class="layout">
+<section class="panel section" id="buy">
+<h2>⚡ Mua Mã Key Tự Động</h2>
+<div class="step"><b>1</b>Chọn Gói Key:</div>
+<div class="package" onclick="selectPack(this,7000,'Key 1 Ngày')"><strong>Key 1 Ngày</strong><span>7.000đ · Kho chưa được kết nối</span></div>
+<div class="package" onclick="selectPack(this,15000,'Key 7 Ngày')"><strong>Key 7 Ngày</strong><span>15.000đ · Kho chưa được kết nối</span></div>
+<div class="package" onclick="selectPack(this,50000,'Key VIP')"><strong>Key VIP</strong><span>50.000đ · Kho chưa được kết nối</span></div>
+<div class="step"><b>2</b>Số Lượng Key Muốn Mua:</div>
+<div class="actions"><button class="btn secondary" onclick="qty(-1)">−</button><input class="field" id="qty" type="number" min="1" value="1" style="max-width:110px;text-align:center"><button class="btn secondary" onclick="qty(1)">+</button></div>
+<div class="total">Thành tiền: <span class="price" id="total">Chưa chọn gói</span></div>
+<button class="btn full" onclick="showToast('Chưa kết nối kho key và máy chủ đặt hàng. Chưa phát sinh giao dịch.')">⚡ Mua Key Ngay</button>
+</section>
+<section class="panel">
+<h2>📦 Mua Tùy Chọn</h2><p class="muted">400đ/key · Tối thiểu 20 key</p>
+<input class="field" id="bulkqty" type="number" min="20" placeholder="Nhập số lượng key" oninput="document.getElementById('bulkprice').textContent=(Math.max(0,+this.value||0)*400).toLocaleString('vi-VN')+'đ'">
+<div class="total">Thành tiền: <span class="price" id="bulkprice">0đ</span></div>
+<button class="btn full" onclick="showToast('Chức năng mua tùy chọn cần kho key và máy chủ.')">Mua tùy chọn</button>
+<div style="border-top:1px solid var(--line);margin-top:20px;padding-top:17px"><h2>⭐ Mua Key CTV</h2><p class="muted">330đ/key · Chỉ dành cho tài khoản CTV đã được xác minh.</p><input class="field" type="number" min="1" placeholder="Số lượng key CTV"><button class="btn full" style="margin-top:10px" onclick="showToast('Chức năng CTV cần tài khoản và máy chủ.')">Mua Key CTV</button></div>
+</section>
+</div>
+
+<section class="panel section" id="mykeys"><h2>📋 Danh Sách Key Của Tôi</h2><div class="list">Vui lòng đăng nhập để xem danh sách key.</div></section>
+<section class="panel section" id="history"><h2>🕒 Lịch Sử Biến Động Số Dư</h2><div class="list">Lịch sử sẽ hiển thị sau khi kết nối tài khoản.</div></section>
+<section class="panel section" id="ranking"><h2>🏆 Bảng Xếp Hạng Đua Top Mua Key</h2><div class="list">Chưa có dữ liệu xếp hạng.</div></section>
+<section class="panel section" id="deposit"><h2>💳 Nạp Tiền</h2><p class="muted">Phương thức nạp tiền chưa được tích hợp. Không chuyển tiền khi chưa có hướng dẫn thanh toán chính thức.</p><button class="btn secondary" onclick="showBank()">Thông tin hỗ trợ</button></section>
+<section class="panel section" id="admin"><h2>🛠️ Quản lý Admin</h2><div class="list">Khu vực quản trị cần máy chủ xác thực quyền Admin. Không nhập mật khẩu hoặc dữ liệu nhạy cảm vào bản giao diện tĩnh.</div></section>
+
+<section class="panel">
+  <h2>🔧 Cấu hình đăng ký / đăng nhập lần đầu</h2>
+  <p class="muted">Bản này đã nối các nút với Firebase Authentication. Để dùng được, chủ web cần tạo Firebase project, bật phương thức Email/Password và điền firebaseConfig của Web App vào mã nguồn. Khi chưa cấu hình, đăng ký/đăng nhập sẽ chưa hoạt động.</p>
+</section>
+<footer>© 2026 VIETANH KEY SHOP · Liên hệ hỗ trợ: <a href="tel:0337729798">0337729798</a></footer>
+</main>
+
+<div class="modalbg" id="bankModal" style="display:flex"><div class="modal"><button type="button" class="closex" aria-label="Đóng" onclick="closeBank()">×</button><h3>🚫 Bank đang lỗi</h3><p>Vui lòng liên hệ hỗ trợ qua số điện thoại <a href="tel:0337729798">0337729798</a> để được hướng dẫn. Chưa có giao dịch nào được thực hiện trên trang này.</p><button type="button" class="btn secondary" onclick="closeBank()">Đóng</button></div></div>
+<div class="toast" id="toast"></div>
+<!-- Firebase SDK: cấu hình Firebase project của bạn ở phần firebaseConfig bên dưới. -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script>
+let selectedPrice=0,selectedName='';
+function showToast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>e.classList.remove('show'),3500)}
+function selectPack(el,p,n){document.querySelectorAll('.package').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');selectedPrice=p;selectedName=n;calc()}
+function qty(n){const e=document.getElementById('qty');e.value=Math.max(1,(+e.value||1)+n);calc()}
+function calc(){const q=Math.max(1,+document.getElementById('qty').value||1);document.getElementById('total').textContent=selectedPrice?(selectedPrice*q).toLocaleString('vi-VN')+'đ':'Chưa chọn gói'}
+document.getElementById('qty').addEventListener('input',calc);
+function go(id,btn){document.getElementById(id).scrollIntoView({behavior:'smooth'});document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));btn.classList.add('active')}
+function showBank(){const m=document.getElementById('bankModal');m.style.display='flex';m.setAttribute('aria-hidden','false')}
+function closeBank(){const m=document.getElementById('bankModal');m.style.display='none';m.setAttribute('aria-hidden','true')}
+
+/* DÁN Firebase web app config vào đây. Không dán mật khẩu hoặc private/service-account key. */
+const firebaseConfig = {
+  apiKey: "YOUR_FIREBASE_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  appId: "YOUR_FIREBASE_APP_ID"
+};
+
+const configReady = firebaseConfig.apiKey !== "YOUR_FIREBASE_API_KEY"
+  && firebaseConfig.projectId !== "YOUR_PROJECT_ID"
+  && firebaseConfig.appId !== "YOUR_FIREBASE_APP_ID";
+
+function setAuthUI(user){
+  const status=document.getElementById('authStatus');
+  const avatar=document.getElementById('userAvatar');
+  const name=document.getElementById('profileName');
+  const email=document.getElementById('profileEmail');
+  const role=document.getElementById('profileRole');
+  document.getElementById('logoutBtn').hidden=!user;
+  document.getElementById('loginBtn').hidden=!!user;
+  document.getElementById('registerBtn').hidden=!!user;
+  if(user){
+    status.textContent='Đã đăng nhập thành công.';
+    avatar.textContent=(user.email||'U').charAt(0).toUpperCase();
+    name.textContent=(user.email||'Tài khoản').split('@')[0];
+    email.textContent=user.email||'';
+    role.textContent='Thành viên';
+  }else{
+    status.textContent=configReady?'Chưa đăng nhập.':'Chưa cấu hình Firebase — xem hướng dẫn bên dưới.';
+    avatar.textContent='K'; name.textContent='Khách';
+    email.textContent='Chưa đăng nhập'; role.textContent='Khách';
+  }
+}
+
+if(!configReady){
+  setAuthUI(null);
+  showToast('Cần cấu hình Firebase trước khi đăng ký hoặc đăng nhập.');
+}else{
+  try{
+    firebase.initializeApp(firebaseConfig);
+    const auth=firebase.auth();
+    auth.onAuthStateChanged(setAuthUI);
+
+    document.getElementById('registerBtn').addEventListener('click',async()=>{
+      const email=document.getElementById('username').value.trim();
+      const password=document.getElementById('password').value;
+      if(!email||!password){showToast('Nhập email và mật khẩu trước nhé.');return;}
+      if(password.length<6){showToast('Mật khẩu cần có ít nhất 6 ký tự.');return;}
+      try{await auth.createUserWithEmailAndPassword(email,password);showToast('Tạo tài khoản thành công!');}
+      catch(e){showToast(firebaseError(e));}
+    });
+
+    document.getElementById('loginBtn').addEventListener('click',async()=>{
+      const email=document.getElementById('username').value.trim();
+      const password=document.getElementById('password').value;
+      if(!email||!password){showToast('Nhập email và mật khẩu trước nhé.');return;}
+      try{await auth.signInWithEmailAndPassword(email,password);showToast('Đăng nhập thành công!');}
+      catch(e){showToast(firebaseError(e));}
+    });
+
+    document.getElementById('logoutBtn').addEventListener('click',async()=>{
+      try{await auth.signOut();showToast('Đã đăng xuất.');}
+      catch(e){showToast(firebaseError(e));}
+    });
+
+    document.getElementById('resetPasswordBtn').addEventListener('click',async()=>{
+      const email=document.getElementById('username').value.trim();
+      if(!email){showToast('Nhập email vào ô Email đăng ký trước.');return;}
+      try{await auth.sendPasswordResetEmail(email);showToast('Đã gửi email đặt lại mật khẩu nếu địa chỉ tồn tại.');}
+      catch(e){showToast(firebaseError(e));}
+    });
+  }catch(e){
+    setAuthUI(null);
+    showToast('Firebase chưa khởi tạo được. Kiểm tra cấu hình Firebase.');
+  }
+}
+
+function firebaseError(e){
+  const codes={
+    'auth/email-already-in-use':'Email này đã được đăng ký.',
+    'auth/invalid-email':'Email không hợp lệ.',
+    'auth/weak-password':'Mật khẩu quá yếu, hãy dùng ít nhất 6 ký tự.',
+    'auth/user-not-found':'Không tìm thấy tài khoản.',
+    'auth/wrong-password':'Mật khẩu không đúng.',
+    'auth/invalid-credential':'Email hoặc mật khẩu không đúng.',
+    'auth/too-many-requests':'Thử lại sau ít phút nhé.',
+    'auth/network-request-failed':'Lỗi mạng. Kiểm tra kết nối Internet.'
+  };
+  return codes[e.code]||'Không thực hiện được: '+(e.message||'lỗi không xác định');
+}
+</script>
+</body>
+</html>
